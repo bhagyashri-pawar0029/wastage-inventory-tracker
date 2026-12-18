@@ -37,6 +37,6 @@ The web page reads `data/inventory_clean.csv` when it opens and again every 60 s
 Synthetic practice dataset, not real company data.
 
 ## Tools
-Power BI, Power Query, DAX, HTML, JavaScript, Chart.js, GitHub Pages. The web page was built with AI assistance (Claude).
+Power BI, Power Query, DAX,GitHub Pages. The web page was built with AI assistance (Claude).
 
 **Author:** Bhagyashri Satish Pawar, B.Voc. Agri Business Management
