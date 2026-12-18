@@ -4,7 +4,6 @@ Tracks daily stock, fruit wastage and storage temperature for 5 products across 
 
 **Live dashboard:** https://bhagyashri-pawar0029.github.io/wastage-inventory-tracker/
 
-![Dashboard overview](screenshots/01-overview.png)
 
 ## Questions it answers
 - Which warehouse and product waste the most?
