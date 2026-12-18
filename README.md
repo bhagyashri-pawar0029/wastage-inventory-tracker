@@ -18,7 +18,6 @@ Tracks daily stock, fruit wastage and storage temperature for 5 products across 
 - **DAX measures:** Total Wasted Kg, Waste Value INR, Waste %, Closing Stock, Avg Daily Dispatch, Days of Cover, Reorder Flag, Breach Count, Breach %.
 - **Visuals:** KPI cards, waste by warehouse, money lost by product, waste reasons, temperature trend, reorder table.
 
-![Power Query steps](screenshots/02-power-query-steps.png)
 
 ## Rules I used
 - `Waste %` = wasted kg / (opening stock + received kg)
